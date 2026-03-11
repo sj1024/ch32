@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sequential__sequentialthinking",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,99 @@
+# Compiled Object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.sym
+*.lss
+
+# Build directories
+build/
+obj/
+.build/
+output/
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Compiler-specific
+*.i*86
+*.x86_64
+*.hex
+
+# GCC specific
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+
+# Tools
+*.stackdump
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# WCH IDE files
+*.wvproj.user
+*.wvproj.bak
+
+# MounRiver Studio files
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Eclipse CDT files
+.autotools
+.cproject
+.project
+.pydevproject
+.settings/
+
+# Archives
+*.7z
+*.jar
+*.rar
+*.zip
+*.gz
+*.bz2
+*.xz
+*.txz
+
+# Patches
+*.orig
+*.rej
+
+# Documentation build outputs
+html/
+latex/
