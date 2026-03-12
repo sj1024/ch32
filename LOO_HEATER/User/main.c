@@ -317,10 +317,10 @@ void job()
         total = 10 * 600;   // 10 min
         printf("POWER ON 10 MIN \r\n");
     } else if(!PIN_read(P_LEFT)) {
-        total = 20 * 600;  // 20 min
+        total = 30 * 600;  // 30 min
         printf("POWER ON 20 MIN \r\n");
     } else if(!PIN_read(P_RIGHT)) {
-        total = 30 * 600;  // 30 min
+        total = 60 * 600;  // 60 min
         printf("POWER ON 30 MIN \r\n");
     } else {
         return;
